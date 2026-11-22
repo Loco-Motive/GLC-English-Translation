@@ -46,6 +46,9 @@ the original while maintaining clarity.
 Aren't you aware that's an etiquette problem in the rom hacking community?
 - No not at all. I have no involvement in the rom hacking community and I think there are a couple of places where I went against it without knowing. I'm happy to disuss as I'm mostly learning this stuff after the fact.
 
+Did you rip off Brandnewscooby's translation or vice versa? 
+- Nope, just an unfortunate trick of timing. They had been working on theirs for a while and I came out of no where and released mine. 25 years and only partial english patches, then two within days of each other. Reality is odd sometimes. 
+
 So what now?
 - I'm still playing through the whole game making sure I didn't miss anything. If I did, I'll update.
 
