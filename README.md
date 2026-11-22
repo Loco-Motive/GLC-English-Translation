@@ -29,18 +29,26 @@
 ## FAQ
 Did I use AI? 
 - Yes! Honestly this started as a project to get more familiar with AI assisted development and see if it could be morally positive (not ripping anyone off at least).
+
 What did you use it for?
 - Making python tools to insert my manual work into the game.
+
 What did you do a thing like that for ?
 - I'm not a GBA rom hacker. Just a person who really enjoys this game and wanted to see it fully in english. I researched rom hacking and collected tool but often found them to ancient, feature poor or just no longer things I could get working.
+
 So what was done by you?
 - The fonts, graphic changes, rewritten lines from the translation, built on top of the Normatt project of course. 
+
 What about the translation?
-- It was originally from ntsc.uk. You can see it cited in the original Normatt project. In places where I couldn't accommodate the whole line I rewrote or reworked the joke to try to retain the most enjoyment of the original while maintaining clarity.
+- It was originally from ntsc.uk. You can see it cited in the original Normatt project. In places where I couldn't accommodate the whole line I rewrote or reworked the joke to try to retain the most enjoyment of
+the original while maintaining clarity.
+
 Aren't you aware that's an etiquette problem in the rom hacking community?
 - No not at all. I have no involvement in the rom hacking community and I think there are a couple of places where I went against it without knowing. I'm happy to disuss as I'm mostly learning this stuff after the fact.
+
 So what now?
 - I'm still playing through the whole game making sure I didn't miss anything. If I did, I'll update.
+
 ## Versions
 - 11/13/2026 v1
 - 11/14/2026 v1.1 Found a bug when loading the third tutorial when entering Rescue 07. Fixed.
