@@ -27,6 +27,9 @@ Secrets:
 
 Versions:
  11/13/2026 v1
+ 11/14/2026 v1.1 Found a bug during intro to Rescue 07. Fixed!
+ 11/15/2026 v1.2 English on the title screen without ruining the original.
+ 12/03/2026 v1.3 Intro text and background caption for Rescue EX fixed!
 
 
 Credits
