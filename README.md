@@ -56,6 +56,8 @@ So what now?
 - 11/13/2026 v1
 - 11/14/2026 v1.1 Found a bug when loading the third tutorial when entering Rescue 07. Fixed.
 - 11/15/2026 v1.2 English on title screen (without ruining the original)
+- 12/03/2026 v1.3 Intro text and background caption for Rescue EX fixed!
+
 ## Credits
 I started with the Normmatt project and continued from there. https://github.com/Normmatt/Guru-Logic-Champ-GBA-Translation
 - LocoMotive 	- Translation, Graphics and Hacking
