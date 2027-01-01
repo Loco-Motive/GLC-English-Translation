@@ -18,7 +18,7 @@
 - .. a ton of things I've forgotten
 ## Instructions
  1. Acquire the no-intro version of Guru Logic Champ (Japan). CRC32 de68f54c SHA-1 77588b6e802de57d1d826c4d43e4c3b0e3aebdae
- 2. Download the .ips file "Guru Logic Champ (Eng v1.3).ips"
+ 2. Download the .ips file "Guru Logic Champ (Eng v1.4).ips"
  3. Use any on or offline patcher to patch the rom.
  4. Enjoy!
 ## Status
@@ -57,6 +57,7 @@ So what now?
 - 11/14/2026 v1.1 Found a bug when loading the third tutorial when entering Rescue 07. Fixed.
 - 11/15/2026 v1.2 English on title screen (without ruining the original)
 - 12/03/2026 v1.3 Intro text and background caption for Rescue EX fixed!
+- 12/31/2026 v1.4 Translated the "suspended game" tag on the save screen!
 
 ## Credits
 I started with the Normmatt project and continued from there. https://github.com/Normmatt/Guru-Logic-Champ-GBA-Translation
